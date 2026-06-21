@@ -1,12 +1,12 @@
-# Appverse Releases
+# APPLORIA Releases
 
 Official APK releases for Appverse apps.
 
 ## Apps
 
-**NeuroVault**: Your Mind, Organized. Anywhere.
+**Arkaleo**: Your Mind, Organized. Anywhere.
 
-NeuroVault is a private, offline‑first notes app focused on security, privacy, and a calm, modern writing and sketching experience. It supports rich text notes (Markdown), hand‑written notes, reminders with local notifications, encrypted attachments and backups, multi‑language UI, and a flexible appearance system with dynamic/custom colors.
+Arkaleo is a comprehensive note-taking ecosystem built to act as your local personal database. It features rich text notes, infinite handwritten canvases, document scanning with OCR, and voice memos. Powered by on-device AI.
 
 ## Download
 
